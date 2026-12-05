@@ -1,1 +1,0 @@
-"""ASEAG Next Bus Sensor."""

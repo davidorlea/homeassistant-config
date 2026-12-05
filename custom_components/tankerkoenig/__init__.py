@@ -1,1 +1,0 @@
-"""Tankerkönig Sensor."""
