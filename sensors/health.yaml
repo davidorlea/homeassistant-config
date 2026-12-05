@@ -1,5 +1,11 @@
 - platform: dwd_pollen
+  name: DWD Pollen 41 Grass
+  unique_id: a42bbbda-0eb9-4fd2-816e-049cda216802
   partregion_id: 41
-  pollen_types:
-    - grass
-    - tree
+  pollen_type: grass
+
+- platform: dwd_pollen
+  name: DWD Pollen 41 Tree
+  unique_id: fa504d0f-0729-4414-808d-a90126e3fcdc
+  partregion_id: 41
+  pollen_type: tree

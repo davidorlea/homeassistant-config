@@ -1,8 +1,12 @@
 - platform: aseag_next_bus
+  name: ASEAG Next Bus 24236 H.1
+  unique_id: 104fbdf4-7a90-46a6-8b3b-ff546f656bf4
   mode: list
   stop_id: 24236
   track: H.1
 
 - platform: tankerkoenig
+  name: Tankerkoenig
+  unique_id: 469b9dd3-9753-4300-9457-1bd1f560ec49
   api_key: !secret tankerkoenig_api_key
   fuel_type: diesel
