@@ -1,5 +1,5 @@
 - platform: history_stats
-  name: history stats away mode
+  name: History Stats Away Mode
   unique_id: 60b4f22a-da71-4189-b672-6f38495fdf09
   entity_id: input_select.away_mode
   state:
@@ -10,7 +10,7 @@
   end: '{{ now() }}'
 
 - platform: history_stats
-  name: history stats bathroom fan
+  name: History Stats Bathroom Fan
   unique_id: 71d268a8-13d6-414a-ac59-6c956863a2a2
   entity_id: fan.bathroom_fan
   state: 'on'
@@ -19,7 +19,7 @@
   end: '{{ now() }}'
 
 - platform: history_stats
-  name: history stats bed mode
+  name: History Stats Bed Mode
   unique_id: 59b4bef0-b3bd-477a-8eb7-307b82461c2b
   entity_id: input_select.bed_mode
   state:
@@ -30,7 +30,7 @@
   end: '{{ now() }}'
 
 - platform: history_stats
-  name: history stats bedroom window left
+  name: History Stats Bedroom Window Left
   unique_id: 86fe5aa7-dce3-40d7-8433-756bbb297641
   entity_id: binary_sensor.bedroom_window_left_contact
   state: 'on'
@@ -39,7 +39,7 @@
   end: '{{ now() }}'
 
 - platform: history_stats
-  name: history stats bedroom window right
+  name: History Stats Bedroom Window Right
   unique_id: 7b7f98c0-b0ff-41bc-8512-f222ddeb7df4
   entity_id: binary_sensor.bedroom_window_right_contact
   state: 'on'
@@ -48,7 +48,7 @@
   end: '{{ now() }}'
 
 - platform: history_stats
-  name: history stats outdoor frontdoor
+  name: History Stats Outdoor Frontdoor
   unique_id: 0b397bbd-0b25-454a-b187-4d08451d407b
   entity_id: binary_sensor.outdoor_frontdoor_contact
   state: 'on'
@@ -57,7 +57,7 @@
   end: '{{ now() }}'
 
 - platform: history_stats
-  name: history stats outdoor backdoor
+  name: History Stats Outdoor Backdoor
   unique_id: 84009a90-1694-446a-b296-5e81c5f50522
   entity_id: binary_sensor.outdoor_backdoor_contact
   state: 'on'
@@ -66,7 +66,7 @@
   end: '{{ now() }}'
 
 - platform: history_stats
-  name: history stats kitchen coffee machine
+  name: History Stats Kitchen Coffee Machine
   unique_id: 7730fca8-b1b3-4c5c-b218-bad85a855bdd
   entity_id: switch.kitchen_coffee_machine
   state: 'on'
@@ -75,7 +75,7 @@
   end: '{{ now() }}'
 
 - platform: history_stats
-  name: history stats kitchen fan
+  name: History Stats Kitchen Fan
   unique_id: 334d2183-08c2-431e-ac20-4976f5bc5f64
   entity_id: fan.kitchen_fan
   state: 'on'
