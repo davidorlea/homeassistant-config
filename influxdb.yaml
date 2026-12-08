@@ -19,36 +19,36 @@ ignore_attributes:
   - icon
 component_config:
   sensor.dwd_pollen_41_grass:
-    override_measurement: 'sensor.dwd_pollen_41_grass'
+    override_measurement: sensor.dwd_pollen_41_grass
   sensor.dwd_pollen_41_tree:
-    override_measurement: 'sensor.dwd_pollen_41_tree'
+    override_measurement: sensor.dwd_pollen_41_tree
   sensor.history_stats_away_mode:
-    override_measurement: 'sensor.history_stats_away_mode'
+    override_measurement: sensor.history_stats_away_mode
     ignore_attributes:
       - value
   sensor.history_stats_bed_mode:
-    override_measurement: 'sensor.history_stats_bed_mode'
+    override_measurement: sensor.history_stats_bed_mode
     ignore_attributes:
       - value
   sensor.history_stats_bedroom_window_left:
-    override_measurement: 'sensor.history_stats_bedroom_window_left'
+    override_measurement: sensor.history_stats_bedroom_window_left
     ignore_attributes:
       - value
   sensor.history_stats_bedroom_window_right:
-    override_measurement: 'sensor.history_stats_bedroom_window_right'
+    override_measurement: sensor.history_stats_bedroom_window_right
     ignore_attributes:
       - value
   sensor.history_stats_kitchen_coffee_machine:
-    override_measurement: 'sensor.history_stats_kitchen_coffee_machine'
+    override_measurement: sensor.history_stats_kitchen_coffee_machine
     ignore_attributes:
       - value
   sensor.history_stats_outdoor_frontdoor:
-    override_measurement: 'sensor.history_stats_outdoor_frontdoor'
+    override_measurement: sensor.history_stats_outdoor_frontdoor
     ignore_attributes:
       - value
   sensor.history_stats_outdoor_backdoor:
-    override_measurement: 'sensor.history_stats_outdoor_backdoor'
+    override_measurement: sensor.history_stats_outdoor_backdoor
     ignore_attributes:
       - value
   sensor.tankerkoenig:
-    override_measurement: 'sensor.tankerkoenig'
+    override_measurement: sensor.tankerkoenig
