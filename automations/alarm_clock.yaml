@@ -1,8 +1,10 @@
 - alias: Alarm Clock
   id: 5bed22d4-e379-4d9e-9363-4c7717c6358b
   triggers:
-    - trigger: template
-      value_template: "{{ now().strftime('%H:%M') == (today_at(states('input_datetime.alarm_clock')) - timedelta(minutes=10)).strftime('%H:%M') }}"
+    - trigger: time
+      at:
+        entity_id: input_datetime.alarm_clock
+        offset: '-00:10:00'
   conditions:
     - condition: state
       entity_id: input_boolean.alarm_clock
