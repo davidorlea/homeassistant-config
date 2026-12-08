@@ -8,8 +8,8 @@
       icon: mdi:bus-clock
       availability: "{{ has_value('sensor.aseag_next_bus_24236_h_1') and state_attr('sensor.aseag_next_bus_24236_h_1', 'predictions') is not none }}"
       state: >-
-        {% if (states("sensor.aseag_next_bus_24236_h_1") | int(0)) >= 1 %}
-          {% set departure = state_attr("sensor.aseag_next_bus_24236_h_1", "predictions")[0].departure %}
+        {% if (states('sensor.aseag_next_bus_24236_h_1') | int(0)) >= 1 %}
+          {% set departure = state_attr('sensor.aseag_next_bus_24236_h_1', 'predictions')[0].departure %}
           {{ ((as_timestamp(departure) - as_timestamp(now())) / 60) | round(0) }}
         {% else %}
           None

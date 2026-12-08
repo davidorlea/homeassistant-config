@@ -4,8 +4,8 @@
   source: sensor.bathroom_multi_sensor_humidity
   round: 2
   unit_time: min
-  time_window: "00:02:00"
-  max_sub_interval: "00:05:00"
+  time_window: '00:02:00'
+  max_sub_interval: '00:05:00'
 
 - platform: derivative
   name: Bedroom Multi Sensor Humidity Derivative
@@ -13,8 +13,8 @@
   source: sensor.bedroom_multi_sensor_humidity
   round: 2
   unit_time: min
-  time_window: "00:02:00"
-  max_sub_interval: "00:05:00"
+  time_window: '00:02:00'
+  max_sub_interval: '00:05:00'
 
 - platform: derivative
   name: Living Room Multi Sensor Humidity Derivative
@@ -22,5 +22,5 @@
   source: sensor.living_room_multi_sensor_humidity
   round: 2
   unit_time: min
-  time_window: "00:02:00"
-  max_sub_interval: "00:05:00"
+  time_window: '00:02:00'
+  max_sub_interval: '00:05:00'

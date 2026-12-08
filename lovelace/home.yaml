@@ -32,7 +32,7 @@ cards:
         title: Ambient Lights
         show_header_toggle: false
         entities:
-          - type: 'custom:rgb-light-card'
+          - type: custom:rgb-light-card
             entity: light.ambient_lights
             size: 28
             justify: center

@@ -5,11 +5,11 @@ random_color:
   fields:
     lights:
       description: List of lights that will be turned on with a random color
-      example: "[light.bathroom, light.kitchen]"
+      example: '[light.bathroom, light.kitchen]'
       required: true
     force:
       description: Set random color although light is already turned on (optional, default false)
-      example: "true"
+      example: 'true'
       default: false
 
   variables:

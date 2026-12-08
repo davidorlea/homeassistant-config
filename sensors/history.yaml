@@ -6,8 +6,8 @@
     - 'on'
     - just on
   type: time
-  start: '{{ now().replace(hour=0, minute=0, second=0) }}'
-  end: '{{ now() }}'
+  start: "{{ now().replace(hour=0, minute=0, second=0) }}"
+  end: "{{ now() }}"
 
 - platform: history_stats
   name: History Stats Bathroom Fan
@@ -15,8 +15,8 @@
   entity_id: fan.bathroom_fan
   state: 'on'
   type: time
-  start: '{{ now().replace(hour=0, minute=0, second=0) }}'
-  end: '{{ now() }}'
+  start: "{{ now().replace(hour=0, minute=0, second=0) }}"
+  end: "{{ now() }}"
 
 - platform: history_stats
   name: History Stats Bed Mode
@@ -26,8 +26,8 @@
     - 'on'
     - just on
   type: time
-  start: '{{ now().replace(hour=0, minute=0, second=0) }}'
-  end: '{{ now() }}'
+  start: "{{ now().replace(hour=0, minute=0, second=0) }}"
+  end: "{{ now() }}"
 
 - platform: history_stats
   name: History Stats Bedroom Window Left
@@ -35,8 +35,8 @@
   entity_id: binary_sensor.bedroom_window_left_contact
   state: 'on'
   type: time
-  start: '{{ now().replace(hour=0, minute=0, second=0) }}'
-  end: '{{ now() }}'
+  start: "{{ now().replace(hour=0, minute=0, second=0) }}"
+  end: "{{ now() }}"
 
 - platform: history_stats
   name: History Stats Bedroom Window Right
@@ -44,8 +44,8 @@
   entity_id: binary_sensor.bedroom_window_right_contact
   state: 'on'
   type: time
-  start: '{{ now().replace(hour=0, minute=0, second=0) }}'
-  end: '{{ now() }}'
+  start: "{{ now().replace(hour=0, minute=0, second=0) }}"
+  end: "{{ now() }}"
 
 - platform: history_stats
   name: History Stats Outdoor Frontdoor
@@ -53,8 +53,8 @@
   entity_id: binary_sensor.outdoor_frontdoor_contact
   state: 'on'
   type: time
-  start: '{{ now().replace(hour=0, minute=0, second=0) }}'
-  end: '{{ now() }}'
+  start: "{{ now().replace(hour=0, minute=0, second=0) }}"
+  end: "{{ now() }}"
 
 - platform: history_stats
   name: History Stats Outdoor Backdoor
@@ -62,8 +62,8 @@
   entity_id: binary_sensor.outdoor_backdoor_contact
   state: 'on'
   type: time
-  start: '{{ now().replace(hour=0, minute=0, second=0) }}'
-  end: '{{ now() }}'
+  start: "{{ now().replace(hour=0, minute=0, second=0) }}"
+  end: "{{ now() }}"
 
 - platform: history_stats
   name: History Stats Kitchen Coffee Machine
@@ -71,8 +71,8 @@
   entity_id: switch.kitchen_coffee_machine
   state: 'on'
   type: time
-  start: '{{ now().replace(hour=0, minute=0, second=0) }}'
-  end: '{{ now() }}'
+  start: "{{ now().replace(hour=0, minute=0, second=0) }}"
+  end: "{{ now() }}"
 
 - platform: history_stats
   name: History Stats Kitchen Fan
@@ -80,5 +80,5 @@
   entity_id: fan.kitchen_fan
   state: 'on'
   type: time
-  start: '{{ now().replace(hour=0, minute=0, second=0) }}'
-  end: '{{ now() }}'
+  start: "{{ now().replace(hour=0, minute=0, second=0) }}"
+  end: "{{ now() }}"
