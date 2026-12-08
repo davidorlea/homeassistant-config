@@ -24,17 +24,18 @@ sonos_play:
 
   sequence:
     - action: sonos.snapshot
-      data:
+      target:
         entity_id: "{{ [master] + slaves }}"
     - action: media_player.unjoin
-      data:
+      target:
         entity_id: "{{ [master] + slaves }}"
     - choose:
         - conditions: "{{ slaves | length >= 1 }}"
           sequence:
             - action: media_player.join
-              data:
+              target:
                 entity_id: "{{ master }}"
+              data:
                 group_members: "{{ slaves }}"
     - action: media_player.volume_set
       target:
@@ -55,5 +56,5 @@ sonos_play:
           sequence:
             - wait_template: "{{ is_state(master, 'paused') }}"
     - action: sonos.restore
-      data:
+      target:
         entity_id: "{{ [master] + slaves }}"

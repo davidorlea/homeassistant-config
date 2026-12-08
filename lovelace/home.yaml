@@ -12,21 +12,21 @@ cards:
             tap_action:
               action: perform-action
               perform_action: media_player.toggle
-              data:
+              target:
                 entity_id: media_player.lg_webos_tv
           - entity: fan.bathroom_fan
             name: Bathroom Fan
             tap_action:
               action: perform-action
               perform_action: fan.toggle
-              data:
+              target:
                 entity_id: fan.bathroom_fan
           - entity: fan.kitchen_fan
             name: Kitchen Fan
             tap_action:
               action: perform-action
               perform_action: fan.toggle
-              data:
+              target:
                 entity_id: fan.kitchen_fan
       - type: entities
         title: Ambient Lights

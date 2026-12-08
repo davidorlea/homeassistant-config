@@ -25,7 +25,7 @@
         seconds: 600
     - event: alarm_clock_wake_up_finished
     - action: media_player.unjoin
-      data:
+      target:
         entity_id: media_player.sonos_device_schlafzimmer
     - action: media_player.volume_set
       target:
