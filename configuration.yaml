@@ -61,8 +61,6 @@ sonos:
       - !secret sonos_media_player_hosts_2
       - !secret sonos_media_player_hosts_3
 
-powercalc:
-
 alexa: !include alexa.yaml
 
 automation: !include_dir_merge_list automations
