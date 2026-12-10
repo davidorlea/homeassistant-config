@@ -1,0 +1,21 @@
+- light:
+    - default_entity_id: light.bathroom_ceiling_light
+      name: Bathroom Ceiling Light
+      unique_id: 9ce68c27-c1bd-4e20-8779-fb704ab1e1b4
+      state: "{{ trigger.id == 'on' }}"
+      optimistic: false
+      turn_on:
+        - stop: "Physical light is read-only"
+          error: true
+      turn_off:
+        - stop: "Physical light is read-only"
+          error: true
+  triggers:
+    - trigger: mqtt
+      topic: zigbee2mqtt/bathrom_fan_switch/action
+      payload: "switch_on"
+      id: "on"
+    - trigger: mqtt
+      topic: zigbee2mqtt/bathrom_fan_switch/action
+      payload: "switch_off"
+      id: "off"
