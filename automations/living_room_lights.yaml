@@ -28,6 +28,78 @@
       target:
         entity_id: light.living_room_ceiling_light
 
+- alias: Turn Living Room Ambient Light on when there is Movement
+  id: 5e081d70-bb9c-4255-8d20-1131a3f6058c
+  triggers:
+    - trigger: state
+      entity_id: binary_sensor.living_room_motion_sensor_occupancy
+      from: 'off'
+      to: 'on'
+    - trigger: state
+      entity_id: binary_sensor.hall_motion_sensor_occupancy
+      from: 'off'
+      to: 'on'
+  conditions:
+    - condition: or
+      conditions:
+        - condition: state
+          entity_id: binary_sensor.living_room_motion_sensor_occupancy
+          state: 'on'
+        - condition: state
+          entity_id: binary_sensor.hall_motion_sensor_occupancy
+          state: 'on'
+    - condition: state
+      entity_id: input_select.bed_mode
+      state:
+        - 'on'
+        - just on
+    - condition: state
+      entity_id: sensor.period_of_day
+      state:
+        - Dusk
+        - Night
+        - Dawn
+  actions:
+    - action: light.turn_on
+      target:
+        entity_id: light.living_room_ambient_light
+
+- alias: Turn Living Room Ambient Light off after last Movement
+  id: 246601ab-03ba-43a9-9aa8-82320d0797e8
+  triggers:
+    - trigger: state
+      entity_id: binary_sensor.living_room_motion_sensor_occupancy
+      from: 'on'
+      to: 'off'
+      for:
+        minutes: 10
+    - trigger: state
+      entity_id: binary_sensor.hall_motion_sensor_occupancy
+      from: 'on'
+      to: 'off'
+      for:
+        minutes: 3
+  conditions:
+    - condition: state
+      entity_id: binary_sensor.living_room_motion_sensor_occupancy
+      state: 'off'
+      for:
+        minutes: 10
+    - condition: state
+      entity_id: binary_sensor.hall_motion_sensor_occupancy
+      state: 'off'
+      for:
+        minutes: 3
+    - condition: state
+      entity_id: input_select.bed_mode
+      state:
+        - 'on'
+        - just on
+  actions:
+    - action: light.turn_off
+      target:
+        entity_id: light.living_room_ambient_light
+
 - alias: Turn Living Room Ambient and Sofa and TV Light on
   id: 861debaa-4310-4053-b98b-2275847691bb
   triggers:
