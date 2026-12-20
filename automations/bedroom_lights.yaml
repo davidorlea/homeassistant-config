@@ -45,6 +45,10 @@
       for:
         minutes: 1
         seconds: 30
+    - trigger: state
+      entity_id: input_select.bed_mode
+      from: 'off'
+      to: just on
   actions:
     - action: light.turn_off
       target:

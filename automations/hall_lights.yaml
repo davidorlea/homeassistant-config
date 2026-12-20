@@ -7,6 +7,11 @@
       to: 'on'
   conditions:
     - condition: state
+      entity_id: input_select.bed_mode
+      state:
+        - just off
+        - 'off'
+    - condition: state
       entity_id: sensor.period_of_day
       state:
         - Sunrise
@@ -37,6 +42,10 @@
       to: 'off'
       for:
         minutes: 3
+    - trigger: state
+      entity_id: input_select.bed_mode
+      from: 'off'
+      to: just on
   actions:
     - action: light.turn_off
       target:
@@ -50,6 +59,11 @@
       from: 'off'
       to: 'on'
   conditions:
+    - condition: state
+      entity_id: input_select.bed_mode
+      state:
+        - just off
+        - 'off'
     - condition: state
       entity_id: sensor.period_of_day
       state:
@@ -82,7 +96,7 @@
       target:
         entity_id: light.hall_ceiling_light
 
-- alias: Turn Hall Ceiling Light on when closing Door and there is Movement
+- alias: Turn Hall Ceiling Light on when closing Door
   id: 14a20f2c-a2bf-4906-b5ab-83636906fc52
   triggers:
     - trigger: state
@@ -90,6 +104,11 @@
       from: 'on'
       to: 'off'
   conditions:
+    - condition: state
+      entity_id: input_select.bed_mode
+      state:
+        - just off
+        - 'off'
     - condition: state
       entity_id: sensor.period_of_day
       state:
@@ -104,7 +123,7 @@
       target:
         entity_id: light.hall_ceiling_light
 
-- alias: Turn Hall Ceiling Light off when closing Door without Movement
+- alias: Turn Hall Ceiling Light off when closing Door
   id: 84446437-ea6c-424a-9a9c-9b4764587566
   triggers:
     - trigger: state
