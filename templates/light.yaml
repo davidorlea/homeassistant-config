@@ -12,10 +12,10 @@
           error: true
   triggers:
     - trigger: mqtt
-      topic: zigbee2mqtt/bathrom_fan_switch/action
+      topic: zigbee2mqtt/bathroom_fan_switch/action
       payload: "switch_on"
       id: "on"
     - trigger: mqtt
-      topic: zigbee2mqtt/bathrom_fan_switch/action
+      topic: zigbee2mqtt/bathroom_fan_switch/action
       payload: "switch_off"
       id: "off"
