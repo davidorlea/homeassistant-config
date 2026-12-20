@@ -5,7 +5,9 @@
       device_class: timestamp
       icon: mdi:clock-start
       availability: "{{ has_value('sensor.influxdb_fritzbox_uptime') }}"
-      state: "{{ (as_timestamp(states.sensor.influxdb_fritzbox_uptime.last_changed) - states.sensor.influxdb_fritzbox_uptime.state | float) | timestamp_utc }}"
+      state: >-
+        {% set uptime = 'sensor.influxdb_fritzbox_uptime' %}
+        {{ (as_timestamp(states[uptime].last_changed) - states(uptime) | float) | timestamp_utc }}
 
     - default_entity_id: sensor.influxdb_pi_last_boot
       name: Pi Last Boot
@@ -13,4 +15,6 @@
       device_class: timestamp
       icon: mdi:clock-start
       availability: "{{ has_value('sensor.influxdb_pi_uptime') }}"
-      state: "{{ (as_timestamp(states.sensor.influxdb_pi_uptime.last_changed) - states.sensor.influxdb_pi_uptime.state | float) | timestamp_utc }}"
+      state: >-
+        {% set uptime = 'sensor.influxdb_pi_uptime' %}
+        {{ (as_timestamp(states[uptime].last_changed) - states(uptime) | float) | timestamp_utc }}

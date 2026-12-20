@@ -7,7 +7,7 @@
       unit_of_measurement: °C
       icon: mdi:thermometer
       availability: "{{ state_attr('weather.meteorologisk', 'temperature') is not none }}"
-      state: >
+      state: >-
         {{ state_attr('weather.meteorologisk', 'temperature') }}
 
     - default_entity_id: sensor.outdoor_humidity
@@ -18,7 +18,7 @@
       unit_of_measurement: '%'
       icon: mdi:water-percent
       availability: "{{ state_attr('weather.meteorologisk', 'humidity') is not none }}"
-      state: >
+      state: >-
         {{ state_attr('weather.meteorologisk', 'humidity') }}
 
     - default_entity_id: sensor.outdoor_dew_point
@@ -29,7 +29,7 @@
       unit_of_measurement: °C
       icon: mdi:water-thermometer
       availability: "{{ state_attr('weather.meteorologisk', 'dew_point') is not none }}"
-      state: >
+      state: >-
         {{ state_attr('weather.meteorologisk', 'dew_point') }}
 
     - default_entity_id: sensor.bathroom_multi_sensor_dew_point
@@ -40,13 +40,13 @@
       unit_of_measurement: °C
       icon: mdi:water-thermometer
       availability: "{{ has_value('sensor.bathroom_multi_sensor_temperature') and has_value('sensor.bathroom_multi_sensor_humidity') }}"
-      state: >
-          {% set t = states('sensor.bathroom_multi_sensor_temperature') | float %}
-          {% set rh = states('sensor.bathroom_multi_sensor_humidity') | float %}
-          {% set a = 17.62 %}
-          {% set b = 243.12 %}
-          {% set gamma = log(rh / 100) + (a * t) / (b + t) %}
-          {{ (b * gamma / (a - gamma)) | round(1) }}
+      state: >-
+        {% set t = states('sensor.bathroom_multi_sensor_temperature') | float %}
+        {% set rh = states('sensor.bathroom_multi_sensor_humidity') | float %}
+        {% set a = 17.62 %}
+        {% set b = 243.12 %}
+        {% set gamma = log(rh / 100) + (a * t) / (b + t) %}
+        {{ (b * gamma / (a - gamma)) | round(1) }}
 
     - default_entity_id: sensor.bedroom_multi_sensor_dew_point
       name: Dew Point
@@ -56,13 +56,13 @@
       unit_of_measurement: °C
       icon: mdi:water-thermometer
       availability: "{{ has_value('sensor.bedroom_multi_sensor_temperature') and has_value('sensor.bedroom_multi_sensor_humidity') }}"
-      state: >
-          {% set t = states('sensor.bedroom_multi_sensor_temperature') | float %}
-          {% set rh = states('sensor.bedroom_multi_sensor_humidity') | float %}
-          {% set a = 17.62 %}
-          {% set b = 243.12 %}
-          {% set gamma = log(rh / 100) + (a * t) / (b + t) %}
-          {{ (b * gamma / (a - gamma)) | round(1) }}
+      state: >-
+        {% set t = states('sensor.bedroom_multi_sensor_temperature') | float %}
+        {% set rh = states('sensor.bedroom_multi_sensor_humidity') | float %}
+        {% set a = 17.62 %}
+        {% set b = 243.12 %}
+        {% set gamma = log(rh / 100) + (a * t) / (b + t) %}
+        {{ (b * gamma / (a - gamma)) | round(1) }}
 
     - default_entity_id: sensor.living_room_multi_sensor_dew_point
       name: Dew Point
@@ -72,10 +72,10 @@
       unit_of_measurement: °C
       icon: mdi:water-thermometer
       availability: "{{ has_value('sensor.living_room_multi_sensor_temperature') and has_value('sensor.living_room_multi_sensor_humidity') }}"
-      state: >
-          {% set t = states('sensor.living_room_multi_sensor_temperature') | float %}
-          {% set rh = states('sensor.living_room_multi_sensor_humidity') | float %}
-          {% set a = 17.62 %}
-          {% set b = 243.12 %}
-          {% set gamma = log(rh / 100) + (a * t) / (b + t) %}
-          {{ (b * gamma / (a - gamma)) | round(1) }}
+      state: >-
+        {% set t = states('sensor.living_room_multi_sensor_temperature') | float %}
+        {% set rh = states('sensor.living_room_multi_sensor_humidity') | float %}
+        {% set a = 17.62 %}
+        {% set b = 243.12 %}
+        {% set gamma = log(rh / 100) + (a * t) / (b + t) %}
+        {{ (b * gamma / (a - gamma)) | round(1) }}
