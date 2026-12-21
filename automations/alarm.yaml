@@ -14,14 +14,11 @@
       from: 'off'
       to: 'on'
   conditions:
-    - condition: or
-      conditions:
-        - condition: state
-          entity_id: input_select.away_mode
-          state: just on
-        - condition: state
-          entity_id: input_select.away_mode
-          state: 'on'
+    - condition: state
+      entity_id: input_select.away_mode
+      state:
+        - 'on'
+        - just on
   actions:
     - parallel:
         - if:

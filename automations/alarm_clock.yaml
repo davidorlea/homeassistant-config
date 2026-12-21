@@ -9,14 +9,11 @@
     - condition: state
       entity_id: input_boolean.alarm_clock
       state: 'on'
-    - condition: or
-      conditions:
-        - condition: state
-          entity_id: input_select.bed_mode
-          state: 'on'
-        - condition: state
-          entity_id: input_select.bed_mode
-          state: just on
+    - condition: state
+      entity_id: input_select.bed_mode
+      state:
+        - 'on'
+        - just on
   actions:
     - event: alarm_clock_wake_up_started
       event_data:
