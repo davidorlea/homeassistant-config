@@ -155,7 +155,17 @@
       for:
         minutes: 1
         seconds: 30
+    - trigger: state
+      entity_id: sensor.period_of_day
+      from: Dawn
+      to: Sunrise
   conditions:
+    - condition: state
+      entity_id: binary_sensor.bedroom_motion_sensor_occupancy
+      state: 'off'
+      for:
+        minutes: 1
+        seconds: 30
     - condition: state
       entity_id: input_select.bed_mode
       state:
@@ -224,6 +234,10 @@
       to: 'off'
       for:
         minutes: 3
+    - trigger: state
+      entity_id: sensor.period_of_day
+      from: Dawn
+      to: Sunrise
   conditions:
     - condition: state
       entity_id: binary_sensor.bedroom_motion_sensor_occupancy

@@ -121,12 +121,9 @@
         - Night
         - Dawn
     - condition: state
-      entity_id: input_select.away_mode
-      state:
-        - just off
-        - 'off'
-    - condition: state
-      entity_id: input_select.bed_mode
+      entity_id:
+        - input_select.away_mode
+        - input_select.bed_mode
       state:
         - just off
         - 'off'
