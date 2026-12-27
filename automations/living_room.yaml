@@ -1,28 +1,6 @@
-- alias: Turn TV on
-  id: 24c4a623-0628-45ae-964a-9436f3cba4d1
-  triggers:
-    - trigger: device
-      domain: mqtt
-      device_id: 86d39ed7bb87433588884e39a14bc36d
-      type: action
-      subtype: brightness_move_up
-  conditions:
-    - condition: state
-      entity_id: media_player.lg_webos_tv
-      state: 'off'
-  actions:
-    - action: media_player.turn_on
-      target:
-        entity_id: media_player.lg_webos_tv
-
 - alias: Turn TV off
   id: 61529196-14fc-4945-adc3-18902d77c5ff
   triggers:
-    - trigger: device
-      domain: mqtt
-      device_id: 86d39ed7bb87433588884e39a14bc36d
-      type: action
-      subtype: brightness_move_down
     - trigger: state
       entity_id: input_select.away_mode
       from: 'off'
@@ -37,40 +15,6 @@
       state: 'on'
   actions:
     - action: media_player.turn_off
-      target:
-        entity_id: media_player.lg_webos_tv
-
-- alias: Turn TV Volume up
-  id: d530c1f7-008d-487a-ac04-6dcd0e8dd2fd
-  triggers:
-    - trigger: device
-      domain: mqtt
-      device_id: 86d39ed7bb87433588884e39a14bc36d
-      type: action
-      subtype: 'on'
-  conditions:
-    - condition: state
-      entity_id: media_player.lg_webos_tv
-      state: 'on'
-  actions:
-    - action: media_player.volume_up
-      target:
-        entity_id: media_player.lg_webos_tv
-
-- alias: Turn TV Volume down
-  id: e2b8f04b-e7ff-45f0-8480-68cbfa1bc024
-  triggers:
-    - trigger: device
-      domain: mqtt
-      device_id: 86d39ed7bb87433588884e39a14bc36d
-      type: action
-      subtype: 'off'
-  conditions:
-    - condition: state
-      entity_id: media_player.lg_webos_tv
-      state: 'on'
-  actions:
-    - action: media_player.volume_down
       target:
         entity_id: media_player.lg_webos_tv
 
