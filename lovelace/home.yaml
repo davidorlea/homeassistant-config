@@ -4,6 +4,53 @@ icon: mdi:home
 cards:
   - type: vertical-stack
     cards:
+      - type: horizontal-stack
+        cards:
+          - type: button
+            entity: binary_sensor.away_mode_active
+            name: Away
+            icon: mdi:home-export-outline
+            icon_height: 24px
+            tap_action:
+              action: perform-action
+              confirmation:
+                text: Activate or deactivate the Away Mode?
+              perform_action: script.mode_toggle
+              data:
+                mode: away
+            hold_action:
+              action: more-info
+              entity: input_select.away_mode
+          - type: button
+            entity: binary_sensor.bed_mode_active
+            name: Bed
+            icon: mdi:bed
+            icon_height: 24px
+            tap_action:
+              action: perform-action
+              confirmation:
+                text: Activate or deactivate the Bed Mode?
+              perform_action: script.mode_toggle
+              data:
+                mode: bed
+            hold_action:
+              action: more-info
+              entity: input_select.bed_mode
+          - type: button
+            entity: binary_sensor.guest_mode_active
+            name: Guest
+            icon: mdi:account-group
+            icon_height: 24px
+            tap_action:
+              action: perform-action
+              confirmation:
+                text: Activate or deactivate the Guest Mode?
+              perform_action: script.mode_toggle
+              data:
+                mode: guest
+            hold_action:
+              action: more-info
+              entity: input_select.guest_mode
       - type: glance
         show_state: false
         entities:

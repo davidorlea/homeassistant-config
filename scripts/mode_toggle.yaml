@@ -1,0 +1,39 @@
+mode_toggle:
+  alias: Toggle Mode
+  mode: single
+
+  fields:
+    mode:
+      description: The mode to toggle
+      required: true
+      selector:
+        select:
+          options:
+            - away
+            - bed
+            - guest
+
+  sequence:
+    - variables:
+        mode_entity: >-
+          {{ {'away': 'input_select.away_mode',
+              'bed': 'input_select.bed_mode',
+              'guest': 'input_select.guest_mode'}[mode] }}
+        current_state: "{{ states(mode_entity) }}"
+        next_state: >-
+          {% if mode == 'guest' %}
+            {{ 'off' if current_state == 'on' else 'on' }}
+          {% elif current_state == 'on' %}
+            just off
+          {% elif current_state == 'just on' %}
+            off
+          {% elif current_state == 'just off' %}
+            on
+          {% else %}
+            just on
+          {% endif %}
+    - action: input_select.select_option
+      target:
+        entity_id: "{{ mode_entity }}"
+      data:
+        option: "{{ next_state | trim }}"

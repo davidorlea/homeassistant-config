@@ -13,3 +13,9 @@ bed_mode:
     - just on
     - just off
     - 'off'
+
+guest_mode:
+  name: Guest Mode
+  options:
+    - 'on'
+    - 'off'

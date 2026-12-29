@@ -54,6 +54,9 @@
         - 'on'
         - just on
     - condition: state
+      entity_id: input_select.guest_mode
+      state: 'off'
+    - condition: state
       entity_id: sensor.period_of_day
       state:
         - Dusk
@@ -95,6 +98,9 @@
       state:
         - 'on'
         - just on
+    - condition: state
+      entity_id: input_select.guest_mode
+      state: 'off'
   actions:
     - action: light.turn_off
       target:

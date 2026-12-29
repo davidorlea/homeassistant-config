@@ -1,0 +1,18 @@
+- binary_sensor:
+    - default_entity_id: binary_sensor.away_mode_active
+      name: Away Mode Active
+      unique_id: 544797d8-5fa6-4adf-b7cd-bf8d877893e4
+      state: >-
+        {{ states('input_select.away_mode') in ['just on', 'on'] }}
+
+    - default_entity_id: binary_sensor.bed_mode_active
+      name: Bed Mode Active
+      unique_id: dac87226-d268-471d-8272-53404861effe
+      state: >-
+        {{ states('input_select.bed_mode') in ['just on', 'on'] }}
+
+    - default_entity_id: binary_sensor.guest_mode_active
+      name: Guest Mode Active
+      unique_id: 57f8281d-a3eb-40e9-a7ad-df68b75bc4f7
+      state: >-
+        {{ states('input_select.guest_mode') in ['on'] }}
