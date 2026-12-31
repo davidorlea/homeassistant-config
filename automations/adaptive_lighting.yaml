@@ -9,8 +9,10 @@
     - action: switch.turn_on
       target:
         entity_id:
-          - switch.adaptive_lighting_sleep_mode_kitchen
-          - switch.adaptive_lighting_sleep_mode_living_room
+          - switch.bedroom_adaptive_lighting_sleep_mode
+          - switch.hall_adaptive_lighting_sleep_mode
+          - switch.kitchen_adaptive_lighting_sleep_mode
+          - switch.living_room_adaptive_lighting_sleep_mode
 
 - alias: Deactivate Sleep Mode of Adaptive Lighting
   id: 2e3918de-b332-4787-940d-f64e5d5e8b21
@@ -23,5 +25,7 @@
     - action: switch.turn_off
       target:
         entity_id:
-          - switch.adaptive_lighting_sleep_mode_kitchen
-          - switch.adaptive_lighting_sleep_mode_living_room
+          - switch.bedroom_adaptive_lighting_sleep_mode
+          - switch.hall_adaptive_lighting_sleep_mode
+          - switch.kitchen_adaptive_lighting_sleep_mode
+          - switch.living_room_adaptive_lighting_sleep_mode

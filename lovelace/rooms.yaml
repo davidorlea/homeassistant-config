@@ -202,7 +202,7 @@ cards:
       - type: entities
         show_header_toggle: false
         entities:
-          - entity: binary_sensor.bathroom_water_leak_sensor_water_leak
+          - entity: binary_sensor.bathroom_water_leak_sensor
             name: Water Leak
             icon: mdi:home-flood
             state_color: true
