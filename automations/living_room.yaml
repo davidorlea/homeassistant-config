@@ -11,12 +11,12 @@
       to: just on
   conditions:
     - condition: state
-      entity_id: media_player.lg_webos_tv
+      entity_id: media_player.living_room_lg_webos_tv
       state: 'on'
   actions:
     - action: media_player.turn_off
       target:
-        entity_id: media_player.lg_webos_tv
+        entity_id: media_player.living_room_lg_webos_tv
 
 - alias: Turn TV Power on
   id: 23f2cd65-f5b3-491c-a87f-2055301daa28
@@ -27,7 +27,7 @@
       type: webostv.turn_on
   conditions:
     - condition: state
-      entity_id: media_player.lg_webos_tv
+      entity_id: media_player.living_room_lg_webos_tv
       state: 'off'
     - condition: state
       entity_id: switch.living_room_tv
@@ -51,16 +51,16 @@
           - condition: or
             conditions:
               - condition: state
-                entity_id: media_player.lg_webos_tv
+                entity_id: media_player.living_room_lg_webos_tv
                 state: 'on'
               - condition: template
                 value_template: "{{ repeat.index >= 10 }}"
     - condition: state
-      entity_id: media_player.lg_webos_tv
+      entity_id: media_player.living_room_lg_webos_tv
       state: 'on'
     - action: media_player.select_source
       target:
-        entity_id: media_player.lg_webos_tv
+        entity_id: media_player.living_room_lg_webos_tv
       data:
         source: Apple TV
 
@@ -74,7 +74,7 @@
         seconds: 30
   conditions:
     - condition: state
-      entity_id: media_player.lg_webos_tv
+      entity_id: media_player.living_room_lg_webos_tv
       state: 'off'
     - condition: state
       entity_id: switch.living_room_tv
