@@ -11,7 +11,7 @@ LetTheDogsOutIntent:
     - action: script.sonos_play
       data:
         devices:
-          - media_player.sonos_device_wohnzimmer
-          - media_player.sonos_device_kuche
+          - media_player.living_room_sonos_beam
+          - media_player.kitchen_sonos_one
         source: http://192.168.178.10:8123/local/sounds/dog_barking.mp3
         volume: 0.3

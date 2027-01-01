@@ -23,24 +23,24 @@
     - event: alarm_clock_wake_up_finished
     - action: media_player.unjoin
       target:
-        entity_id: media_player.sonos_device_schlafzimmer
+        entity_id: media_player.bedroom_sonos_one
     - action: media_player.volume_set
       target:
-        entity_id: media_player.sonos_device_schlafzimmer
+        entity_id: media_player.bedroom_sonos_one
       data:
         volume_level: 0.04
     - action: media_player.volume_mute
       target:
-        entity_id: media_player.sonos_device_schlafzimmer
+        entity_id: media_player.bedroom_sonos_one
       data:
         is_volume_muted: false
     - action: media_player.shuffle_set
       target:
-        entity_id: media_player.sonos_device_schlafzimmer
+        entity_id: media_player.bedroom_sonos_one
       data:
         shuffle: true
     - action: media_player.select_source
       target:
-        entity_id: media_player.sonos_device_schlafzimmer
+        entity_id: media_player.bedroom_sonos_one
       data:
         source: Apple Music Hits

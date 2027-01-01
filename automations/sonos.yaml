@@ -4,9 +4,9 @@
   triggers:
     - trigger: state
       entity_id:
-        - media_player.sonos_device_kuche
-        - media_player.sonos_device_schlafzimmer
-        - media_player.sonos_device_wohnzimmer
+        - media_player.kitchen_sonos_one
+        - media_player.bedroom_sonos_one
+        - media_player.living_room_sonos_beam
       to:
         - idle
         - paused
@@ -30,9 +30,9 @@
   triggers:
     - trigger: state
       entity_id:
-        - media_player.sonos_device_kuche
-        - media_player.sonos_device_schlafzimmer
-        - media_player.sonos_device_wohnzimmer
+        - media_player.kitchen_sonos_one
+        - media_player.bedroom_sonos_one
+        - media_player.living_room_sonos_beam
       to:
         - idle
         - paused
@@ -64,11 +64,11 @@
     - action: media_player.media_pause
       target:
         entity_id:
-          - media_player.sonos_device_kuche
-          - media_player.sonos_device_wohnzimmer
+          - media_player.kitchen_sonos_one
+          - media_player.living_room_sonos_beam
     - condition: state
       entity_id: input_select.away_mode
       state: just on
     - action: media_player.media_pause
       target:
-        entity_id: media_player.sonos_device_schlafzimmer
+        entity_id: media_player.bedroom_sonos_one

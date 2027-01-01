@@ -45,9 +45,9 @@
             - action: script.sonos_play
               data:
                 devices:
-                  - media_player.sonos_device_wohnzimmer
-                  - media_player.sonos_device_kuche
-                  - media_player.sonos_device_schlafzimmer
+                  - media_player.living_room_sonos_beam
+                  - media_player.kitchen_sonos_one
+                  - media_player.bedroom_sonos_one
                 source: http://192.168.178.10:8123/local/sounds/alarm_siren.mp3
                 volume: 0.2
 
@@ -74,8 +74,8 @@
     - action: script.sonos_play
       data:
         devices:
-          - media_player.sonos_device_wohnzimmer
-          - media_player.sonos_device_kuche
-          - media_player.sonos_device_schlafzimmer
+          - media_player.living_room_sonos_beam
+          - media_player.kitchen_sonos_one
+          - media_player.bedroom_sonos_one
         source: http://192.168.178.10:8123/local/sounds/alarm_siren.mp3
         volume: 0.2

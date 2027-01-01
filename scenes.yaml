@@ -18,9 +18,9 @@
     light.living_room_tv_light: 'on'
     light.hall_ceiling_light: 'off'
     light.bedroom_ceiling_light: 'off'
-    media_player.sonos_device_kuche:
+    media_player.kitchen_sonos_one:
       state: paused
-    media_player.sonos_device_schlafzimmer:
+    media_player.bedroom_sonos_one:
       state: paused
-    media_player.sonos_device_wohnzimmer:
+    media_player.living_room_sonos_beam:
       state: paused
