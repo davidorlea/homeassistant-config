@@ -8,9 +8,9 @@ cards:
         cards:
           - type: button
             entity: binary_sensor.away_mode_active
-            name: Away
+            show_name: false
             icon: mdi:home-export-outline
-            icon_height: 24px
+            icon_height: 48px
             tap_action:
               action: perform-action
               confirmation:
@@ -23,9 +23,9 @@ cards:
               entity: input_select.away_mode
           - type: button
             entity: binary_sensor.bed_mode_active
-            name: Bed
+            show_name: false
             icon: mdi:bed
-            icon_height: 24px
+            icon_height: 48px
             tap_action:
               action: perform-action
               confirmation:
@@ -38,9 +38,9 @@ cards:
               entity: input_select.bed_mode
           - type: button
             entity: binary_sensor.guest_mode_active
-            name: Guest
+            show_name: false
             icon: mdi:account-group
-            icon_height: 24px
+            icon_height: 48px
             tap_action:
               action: perform-action
               confirmation:
